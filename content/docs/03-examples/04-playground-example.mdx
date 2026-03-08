@@ -1,0 +1,36 @@
+---
+title: Playground Example
+description: A full-screen interactive playground integrating the Telva editor component.
+---
+
+# Playground Integration
+
+This example shows how to integrate the `Telva` editor into a Next.js Client Component with SSR disabled, ensuring it only runs in the browser.
+
+```bash
+npm i telva
+```
+
+```tsx
+"use client"
+import React from 'react'
+import dynamic from 'next/dynamic'
+
+const Telva = dynamic(() => import('telva').then((mod) => mod.Telva), {
+  ssr: false,
+})
+
+export default function Playground() {
+  return (
+    <section className='h-screen w-screen'>
+      <Telva />
+    </section>
+  )
+}
+```
+
+## Key details
+
+- **Dynamic Import:** Used to skip Server-Side Rendering (SSR) for the editor.
+- **Full Screen:** The container uses `h-screen w-screen` to give the canvas full viewport priority.
+- **Client Component:** Requires the `"use client"` directive at the top.

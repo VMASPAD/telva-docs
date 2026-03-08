@@ -9,8 +9,11 @@ export const gitConfig = {
 
 export function baseOptions(): BaseLayoutProps {
   return {
-    nav: {
-      title: 'My App',
+    nav: { 
+      children: <div className='flex flex-row gap-5 justify-center items-center mr-5'><img src="/favicon.ico" alt="Logo" className="size-10 rounded-sm" />
+      <a href="https://telva-page.vercel.app/">Web</a>
+      <a href="https://npmx.dev/package/telva">NPM</a>
+      </div>,
     },
     githubUrl: `https://github.com/${gitConfig.user}/${gitConfig.repo}`,
   };
