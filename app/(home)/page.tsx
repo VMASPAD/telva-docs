@@ -15,9 +15,9 @@ export default function HomePage() {
         </div>
         
         <h1 className="text-5xl md:text-7xl font-semibold tracking-tight text-fd-foreground mb-6 max-w-4xl text-balance">
-          Reusable drawing libraries <br className="hidden md:block" />
+          Telva{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-fd-primary to-blue-400">
-            built for performance
+            Docs
           </span>
         </h1>
         
@@ -34,7 +34,7 @@ export default function HomePage() {
             <ArrowRight className="size-4" />
           </Link>
           <a 
-            href="https://github.com/fuma-nama/fumadocs" 
+            href="https://github.com/vmaspad/telva" 
             target="_blank" 
             rel="noreferrer"
             className="inline-flex items-center justify-center gap-2 px-6 py-3 text-base font-medium transition-colors border rounded-md border-fd-border bg-fd-background text-fd-foreground hover:bg-fd-accent/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-fd-ring focus-visible:ring-offset-2"
@@ -56,7 +56,9 @@ export default function HomePage() {
             </div>
             <div className="ml-4 text-xs font-mono text-gray-400">content/docs/03-examples/04-playground-example.mdx — Telva</div>
           </div>
+          
           <div className="p-6 overflow-x-auto text-sm font-mono text-gray-300">
+            
             <pre className="!bg-transparent !p-0 !m-0 selection:bg-blue-500/30">
               <code className="block"><span className="text-[#ff7b72]">import</span> React <span className="text-[#ff7b72]">from</span> <span className="text-[#a5d6ff]">'react'</span>;</code>
               <code className="block"><span className="text-[#ff7b72]">import</span> dynamic <span className="text-[#ff7b72]">from</span> <span className="text-[#a5d6ff]">'next/dynamic'</span>;</code>
