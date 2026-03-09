@@ -1,0 +1,11 @@
+{
+  "title": "Telva Docs",
+  "pages": [
+    "index",
+    "getting-started",
+    "integration",
+    "reference",
+    "extension",
+    "operations"
+  ]
+}

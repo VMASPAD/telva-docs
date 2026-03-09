@@ -1,0 +1,9 @@
+{
+  "title": "Reference",
+  "pages": [
+    "telva-props",
+    "callbacks-and-lifecycle",
+    "telvaapp-cookbook",
+    "types-and-enums"
+  ]
+}

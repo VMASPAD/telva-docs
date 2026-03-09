@@ -11,7 +11,7 @@ export default function HomePage() {
       <section className="flex-1 flex flex-col items-center justify-center px-6 pt-32 pb-24 mx-auto max-w-5xl text-center">
         <div className="inline-flex items-center gap-2 px-3 py-1 mb-6 text-sm font-medium border rounded-full text-fd-primary border-fd-border bg-fd-accent/20">
           <Zap className="size-4" />
-          <span>v1.1.0 Released</span>
+          <span>v1.1.5 Released</span>
         </div>
         
         <h1 className="text-5xl md:text-7xl font-semibold tracking-tight text-fd-foreground mb-6 max-w-4xl text-balance">
